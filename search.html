@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MovieSearch UI</title>
+    <link rel="stylesheet" href="search.css" />
+    <!-- <link rel="stylesheet" href="style.css" /> -->
+  </head>
+  <body>
+    <header>
+      <div class="logo">Movie<span>Search</span></div>
+      <div class="header-search">
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+        >
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input type="text" placeholder="Search..." />
+      </div>
+      <div class="header-icons">
+        <svg class="heart" viewBox="0 0 24 24" fill="#ff0033">
+          <path
+            d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+          ></path>
+        </svg>
+      </div>
+    </header>
+
+    <main>
+      <h1>Search Results</h1>
+      <p class="subtitle">Showing results for <em>"Interstellar Noir"</em></p>
+
+      <div class="movie-grid">
+        <div class="movie-card">
+          <div class="image-wrapper">
+            <img
+              src="https://images.unsplash.com/photo-1517602302552-471fe67acf66?auto=format&fit=crop&w=300&h=450&q=80"
+              alt="Midnight Protocol"
+            />
+            <div class="card-heart">
+              <svg viewBox="0 0 24 24" fill="white">
+                <path
+                  d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+                ></path>
+              </svg>
+            </div>
+          </div>
+          <h3>Midnight Protocol</h3>
+        </div>
+
+        <div class="movie-card">
+          <div class="image-wrapper">
+            <img
+              src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=300&h=450&q=80"
+              alt="Rust Horizon"
+            />
+            <div class="card-heart">
+              <svg viewBox="0 0 24 24" fill="white">
+                <path
+                  d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+                ></path>
+              </svg>
+            </div>
+          </div>
+          <h3>Rust Horizon</h3>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <a href="/index.html" class="bottom-nav" aria-label="Go to Home">
+        <span class="icon-home" aria-hidden="true">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            height="24px"
+            viewBox="0 -960 960 960"
+            width="24px"
+            fill="#808080"
+          >
+            <path
+              d="M240-200h120v-240h240v240h120v-360L480-740 240-560v360Zm-80 80v-480l320-240 320 240v480H520v-240h-80v240H160Zm320-350Z"
+            />
+          </svg>
+        </span>
+        <span class="nav-item">Home</span>
+      </a>
+
+      <a
+        href="/search.html"
+        class="bottom-nav bottom-nav-page"
+        aria-label="Search for Movie"
+      >
+        <span class="icon-search" aria-hidden="true">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            height="24px"
+            viewBox="0 -960 960 960"
+            width="24px"
+            fill="#808080"
+          >
+            <path
+              d="M784-120 532-372q-30 24-69 38t-83 14q-109 0-184.5-75.5T120-580q0-109 75.5-184.5T380-840q109 0 184.5 75.5T640-580q0 44-14 83t-38 69l252 252-56 56ZM380-400q75 0 127.5-52.5T560-580q0-75-52.5-127.5T380-760q-75 0-127.5 52.5T200-580q0 75 52.5 127.5T380-400Z"
+            />
+          </svg>
+        </span>
+        <span class="nav-item">Search</span>
+      </a>
+
+      <a
+        href="/favourites.html"
+        class="bottom-nav"
+        aria-label="Go to favourites"
+      >
+        <span class="icon-favourites" aria-hidden="true">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            height="24px"
+            viewBox="0 -960 960 960"
+            width="24px"
+            fill="#808080"
+          >
+            <path
+              d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Zm0-108q96-86 158-147.5t98-107q36-45.5 50-81t14-70.5q0-60-40-100t-100-40q-47 0-87 26.5T518-680h-76q-15-41-55-67.5T300-774q-60 0-100 40t-40 100q0 35 14 70.5t50 81q36 45.5 98 107T480-228Zm0-273Z"
+            />
+          </svg>
+        </span>
+        <span class="nav-item">Favorites</span>
+      </a>
+    </footer>
+  </body>
+</html>
